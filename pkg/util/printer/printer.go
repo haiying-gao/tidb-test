@@ -63,7 +63,7 @@ func GetTiDBInfo() string {
 	if versioninfo.TiDBEnterpriseExtensionGitHash != "" {
 		enterpriseVersion = fmt.Sprintf("\nEnterprise Extension Commit Hash: %s", versioninfo.TiDBEnterpriseExtensionGitHash)
 	}
-	return fmt.Sprintf("Release Version: %s\n"+
+	return fmt.Sprintf("Release self Version: %s\n"+
 		"Edition: %s\n"+
 		"Git Commit Hash: %s\n"+
 		"Git Branch: %s\n"+
